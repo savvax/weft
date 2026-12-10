@@ -1,0 +1,223 @@
+"app.name" = "Weft";
+"toggle.title" = "Turn on Weft";
+
+"menu.settings" = "Settings\U2026";
+"menu.total" = "Total";
+"menu.quit" = "Quit Weft";
+"menu.off.title" = "Turn off Weft?";
+"menu.off.message" = "Connections that will be interrupted: %lld";
+"menu.off.confirm" = "Turn off";
+"menu.off.cancel" = "Cancel";
+
+"tab.links" = "Links";
+"tab.rules" = "Rules";
+"tab.general" = "General";
+"tab.helper" = "Helper";
+"tab.diagnostics" = "Diagnostics";
+
+"state.off" = "Off";
+"state.starting" = "Starting\U2026";
+"state.working" = "Working";
+"state.passThrough.vpn" = "Pass-through: VPN";
+"state.waiting.oneLink" = "Waiting: one link";
+"state.waiting.sameRouter" = "Waiting: same router";
+"state.waiting.noFamily" = "Waiting: no network";
+
+"helper.notInstalled" = "Helper not installed";
+"helper.needsUpdate" = "Helper needs an update";
+"helper.needsApproval" = "Approve the new version";
+"helper.disabledInSettings" = "Helper is off in System Settings";
+"helper.unavailable" = "Helper unavailable";
+"helper.install" = "Install Helper";
+"helper.update" = "Update Helper";
+"helper.approve" = "Approve";
+"helper.uninstall" = "Uninstall Helper";
+"helper.disabledInSettings.hint" = "Turn Weft on in System Settings \U2192 General \U2192 Login Items, then try again.";
+"helper.installed" = "Installed, version %lld.%lld";
+"helper.installed.off" = "Installed; its version shows while Weft is on";
+"helper.stateUnknown" = "Helper state is not known yet";
+"helper.root.title" = "What root does";
+"helper.root.intro" = "The helper needs the administrator password once, at installation. With root rights it:";
+"helper.task.adapter" = "creates the adapter (utun) when Weft is turned on;";
+"helper.task.routes" = "adds and removes the fixed set of capture routes;";
+"helper.task.watchdog" = "removes the routes itself when the heartbeat stops (watchdog).";
+"helper.root.nothingElse" = "Nothing else: no packets, no network access, no other programs.";
+
+"helper.action.installing" = "Installing the helper\U2026";
+"helper.action.uninstalling" = "Removing the helper\U2026";
+"helper.action.succeeded" = "Done.";
+"helper.action.cancelled" = "Cancelled: the password dialog was closed.";
+"helper.action.failed" = "Failed, exit code %lld";
+"helper.action.notFromBundle" = "Weft must run from Weft.app to install or remove the helper.";
+
+"role.active" = "Active";
+"role.overflow" = "Overflow";
+"role.reserve" = "Reserve";
+"role.off" = "Off";
+"role.default" = "Default";
+
+"kind.ethernet" = "Ethernet";
+"kind.wifi" = "Wi-Fi";
+"kind.tether" = "Tethering";
+"kind.other" = "Other";
+
+"health.working" = "working";
+
+"reason.working" = "working, %@, %@ of traffic";
+"reason.idleFastNotSaturated" = "idle: the fast link is not saturated";
+"reason.sameRouter" = "same router as %@";
+"reason.pausedVPN" = "paused: the VPN directs all traffic";
+"reason.reserve" = "reserve";
+"reason.quotaExhausted" = "quota used up";
+"reason.off" = "off";
+"reason.checking" = "checking";
+"reason.noInternet" = "no internet";
+"reason.captivePortal" = "sign-in portal";
+"reason.noRoute" = "no route";
+"reason.notAggregating" = "not combining";
+
+"links.none" = "No links yet. A link is a physical interface with a default route.";
+"links.role" = "Role";
+"links.noLimit" = "no limit";
+"links.auto" = "automatic";
+"links.capacityUp" = "Upload capacity, Mbit/s";
+"links.capacityDown" = "Download capacity, Mbit/s";
+"links.quotaGB" = "Quota, GB";
+"links.period" = "Quota period";
+"period.day" = "per day";
+"period.month" = "per month";
+"links.useAnyway" = "Use anyway (same router)";
+"apply" = "Apply";
+
+"rules.none" = "No rules. Rules are checked in order; the first match wins.";
+"rules.remove" = "Delete rule";
+"rules.add" = "New rule";
+"rules.match" = "Match";
+"rules.match.address" = "By address";
+"rules.match.domain" = "By domain";
+"rules.cidr" = "Address or network (CIDR)";
+"rules.port" = "Port (optional)";
+"rules.domain" = "Domain suffix";
+"rules.domain.example" = "example.com";
+"rules.action" = "Action";
+"rules.link" = "Link";
+"rules.link.choose" = "Choose a link";
+"rules.strict" = "Strict: fail instead of falling back to another link";
+"rules.addButton" = "Add";
+
+"action.distribute" = "Distribute";
+"action.only" = "only via %@";
+"action.primary" = "Always primary link";
+"action.downloader" = "Downloader";
+"rule.address" = "address %@";
+"rule.addressPort" = "address %@, port %lld";
+"rule.domain" = "domain %@";
+"rule.strict" = "strict";
+
+"settings.readSiteNames" = "Read site names from the first segment";
+"settings.silentTransfer" = "Silent transfer to the site's link";
+"settings.swarm" = "UDP swarm mode";
+"settings.activeProbe" = "Active link probe";
+"settings.activeProbe.note" = "A request to captive.apple.com through the link";
+"settings.updateCheck" = "Check for updates";
+"settings.updateCheck.note" = "Checks GitHub Releases; off by default";
+"settings.update.available %@" = "A new version is available: %@";
+"settings.update.page" = "Release page";
+"settings.launchAtLogin" = "Launch at login";
+"settings.readSiteNames.note" = "Takes only the site name from the TLS or HTTP greeting, so one site keeps one link. Nothing else is read.";
+"settings.silentTransfer.note" = "If the site is tied to another link and nothing has been sent yet, the connection is reopened there.";
+"settings.swarm.note" = "Torrent clients talk to many peers at once: new peers are spread over the links.";
+"general.traffic" = "Distribution";
+"general.links" = "Links";
+"general.app" = "App";
+
+"error.invalidNumber" = "Enter a positive number.";
+"error.bothOrNeither" = "Fill both fields or leave both empty.";
+"error.invalidAddress" = "Not a CIDR (for example 10.0.0.0/8, no host bits).";
+"error.invalidPort" = "Port must be a number from 0 to 65535.";
+"error.emptyDomain" = "Enter a domain suffix.";
+"error.missingLink" = "Choose a link.";
+
+"whyNoGain.title" = "Why no gain?";
+"whyNoGain.none" = "No known reasons.";
+"whyNoGain.hint" = "One connection never gets faster: the gain comes from having several.";
+"blocker.sameRouter" = "Both links lead to the same router, and the speed behind it does not add up.";
+"blocker.vpn" = "A VPN directs all traffic into its tunnel, so Weft steps aside.";
+"blocker.singleConnection" = "Only one connection is active, and one connection never gets faster.";
+"blocker.affinityHoldsAll" = "All connections go to one site, and affinity keeps them on one link.";
+"blocker.missingIPv6" = "The second link has no IPv6, and the app chose IPv6.";
+"blocker.secondLinkTooSlow" = "The second link is under 10% of the first and adds nothing.";
+
+"decision.kind.managed" = "via %@";
+"decision.kind.passThrough" = "pass-through %@";
+"decision.kind.rejected" = "rejected: %@";
+"rejection.flowLimit" = "flow limit";
+"rejection.strictRuleUnavailable" = "strict rule, link unavailable";
+"rejection.noRoute" = "no route";
+
+"decision.naturalRouteNotDefault" = "natural route is not a default route (LAN, VPN subnet)";
+"decision.naturalRouteNotManaged" = "the default route does not belong to a managed link";
+"decision.notCapturing" = "not capturing at that moment";
+"decision.noLinkForFamily" = "no usable link with this address family";
+"decision.insufficientData" = "not enough data to decide";
+"decision.rulePrimary" = "rule: always the primary link";
+"decision.rulePinned" = "rule: only this link";
+"decision.ruleDownloader" = "rule: downloader";
+"decision.affinity" = "the site's link (affinity)";
+"decision.fillInOrder" = "first link below the load threshold";
+"decision.proportional" = "proportional split";
+"decision.explore" = "exploring a link with unknown capacity";
+"decision.equalize" = "faster per connection on this link";
+"decision.flowLimit" = "flow limit reached";
+"decision.strictRuleUnavailable" = "strict rule: link unavailable";
+"decision.noRoute" = "no route to the destination";
+
+"diag.counters" = "Counters";
+"counter.malformed" = "Malformed packets";
+"counter.unsupported" = "Unsupported protocols";
+"counter.flowLimit" = "Flows rejected by the limits";
+"counter.loopDrops" = "Packets dropped by the loop guard";
+"counter.tcpFlows" = "TCP connections";
+"counter.udpSessions" = "UDP sessions";
+"diag.throughWeft" = "Share of traffic through Weft";
+"diag.throughWeft.rest" = "The rest bypasses Weft: local network, VPN, apps with their own binding.";
+"diag.unknown" = "\U2014";
+"diag.calibrate.title" = "Calibration";
+"calibrate" = "Calibrate";
+"diag.calibrate.note" = "Runs the system networkQuality on each link in turn and on all together, and shows whether the speeds add up.";
+"diag.calibrate.link" = "Link";
+"diag.calibrate.downUp" = "download / upload";
+"diag.calibrate.sum" = "Sum, each link alone";
+"diag.calibrate.together" = "All links together";
+"diag.calibrate.running" = "Measuring\U2026";
+"diag.calibrate.failed" = "Calibration failed: networkQuality could not measure any link.";
+"diag.calibrate.addUp" = "The speeds add up: the links are independent, and Weft can use all of them at once.";
+"diag.calibrate.bottleneck" = "The links share a bottleneck (same router or provider?).";
+"diag.log.title" = "Decision log";
+"diag.log.show" = "Show log";
+"diag.log.filter" = "Address or site";
+"diag.log.reason" = "Reason";
+"diag.log.anyReason" = "Any";
+"diag.log.time" = "Time";
+"diag.log.destination" = "Destination";
+"diag.log.site" = "Site";
+"diag.log.decision" = "Decision";
+
+"onboarding.title" = "Welcome to Weft";
+"onboarding.what.1" = "Spreads new connections over several internet links (Ethernet, Wi-Fi, phone tethering).";
+"onboarding.what.2" = "Everything happens on this Mac: no servers.";
+"onboarding.doesNot.1" = "Never speeds up a single connection; the gain comes from having several.";
+"onboarding.doesNot.2" = "No account, no telemetry, no external servers.";
+"onboarding.password.title" = "Why the administrator password";
+"onboarding.firewall" = "Firewalls (Little Snitch, LuLu) will show connections from Weft, not from the app that made them.";
+"later" = "Later";
+
+"unit.kbit" = "kbit/s";
+"unit.mbit" = "Mbit/s";
+"unit.gbit" = "Gbit/s";
+
+"total" = "Total: %@";
+"chart.seconds" = "Second";
+"chart.label" = "Speed over the last minute";
+"chart.caption" = "Mbit/s \U00B7 last minute";
+"chart.now" = "now %@";
